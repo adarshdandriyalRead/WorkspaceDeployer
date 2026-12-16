@@ -40,6 +40,7 @@
         <members>WD_JobQueueableTest</members>
         <members>WD_KeyField</members>
         <members>WD_KeyFieldTest</members>
+        <members>WD_LightningMock</members>
         <members>WD_LightningRuleMinter</members>
         <members>WD_LightningRuleMinterEdgeTest</members>
         <members>WD_LightningRuleMinterTest</members>
@@ -61,6 +62,11 @@
         <members>WD_RoutePort</members>
         <members>WD_RuleContext</members>
         <members>WD_RuleContextTest</members>
+        <members>WD_RuleRestore</members>
+        <members>WD_RuleSync</members>
+        <members>WD_RuleSyncTest</members>
+        <members>WD_RuleText</members>
+        <members>WD_RuleTextTest</members>
         <members>WD_RulesetNaming</members>
         <members>WD_RulesetNamingTest</members>
         <members>WD_TestMock</members>
